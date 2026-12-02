@@ -1,2 +1,3 @@
-# tangtaue github blog from Hux template Blog
-#### [View Live Hux Blog &rarr;](http://huangxuan.me)
+# TangTaue Blog
+
+Personal blog built with Jekyll and published on GitHub Pages.
