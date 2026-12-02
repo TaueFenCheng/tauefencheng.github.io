@@ -1,0 +1,196 @@
+---
+title: CV
+permalink: /cv/
+---
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="唐佳强，高级前端 / 全栈工程师简历">
+    <title>唐佳强 - 高级前端 / 全栈工程师</title>
+    <style>
+        * { box-sizing: border-box; }
+        :root { --ink: #202938; --muted: #667085; --line: #dfe3e8; --accent: #1769aa; }
+        body {
+            margin: 0;
+            background: #f5f7fa;
+            color: var(--ink);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.58;
+        }
+        .container {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 38px 48px;
+            background: #fff;
+            box-shadow: 0 4px 18px rgba(16, 24, 40, .06);
+        }
+        .header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 24px;
+            padding-bottom: 18px;
+            border-bottom: 2px solid var(--ink);
+        }
+        h1 { margin: 0 0 4px; font-size: 30px; letter-spacing: 1px; }
+        .role { color: var(--accent); font-size: 15px; font-weight: 600; }
+        .contact-info { color: var(--muted); font-size: 13px; line-height: 1.8; text-align: right; }
+        .contact-info a, .ref-link { color: var(--accent); text-decoration: none; }
+        .intro { margin: 16px 0 12px; color: #344054; }
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; color: #475467; font-size: 13px; }
+        h2 {
+            margin: 22px 0 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--line);
+            color: var(--ink);
+            font-size: 17px;
+            line-height: 1.4;
+        }
+        h3 {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            margin: 13px 0 4px;
+            font-size: 15px;
+            line-height: 1.45;
+        }
+        h3 .sub { flex: 0 0 auto; color: var(--muted); font-size: 13px; font-weight: 400; text-align: right; }
+        ul { margin: 0; padding: 0; list-style: none; }
+        li { position: relative; margin: 4px 0; padding-left: 16px; }
+        li::before { content: "•"; position: absolute; left: 0; color: var(--accent); }
+        .skill-list li { margin: 5px 0; }
+        .label { color: var(--ink); font-weight: 700; }
+        .tag { display: inline-block; margin: 0 3px 3px 0; padding: 1px 6px; border-radius: 3px; background: #f0f4f8; color: #344054; font-size: 12px; }
+        .project-note { color: var(--muted); font-size: 13px; font-weight: 400; }
+        .repo { margin-top: 3px; color: var(--muted); font-size: 13px; }
+        .repo a { overflow-wrap: anywhere; }
+        .avoid-break { break-inside: avoid; page-break-inside: avoid; }
+        @media (max-width: 680px) {
+            body { background: #fff; }
+            .container { margin: 0; padding: 24px 20px; box-shadow: none; }
+            .header, h3 { display: block; }
+            .contact-info { margin-top: 10px; text-align: left; }
+            h3 .sub { display: block; margin-top: 2px; text-align: left; }
+            .info-grid { grid-template-columns: 1fr; }
+        }
+        @media print {
+            @page { size: A4; margin: 14mm 15mm; }
+            body { background: #fff; font-size: 12px; }
+            .container { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+            h2 { margin-top: 15px; }
+            h3 { margin-top: 9px; }
+            a { color: inherit; }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+    <header class="header">
+        <div>
+            <h1>唐佳强</h1>
+            <div class="role">高级前端 / 全栈工程师｜前端架构与 AI 应用方向</div>
+        </div>
+        <div class="contact-info">
+            <div><a href="tel:15808440294">15808440294</a> · <a href="mailto:tangtaue0826@163.com">tangtaue0826@163.com</a></div>
+            <div>深圳 · 6 年工作经验</div>
+        </div>
+    </header>
+
+    <p class="intro">6 年前端及全栈研发经验，覆盖 React/Vue、微前端、Node.js BFF、GIS 可视化和 AI Agent/RAG。具备从工程基础设施、平台研发到业务交付的完整实践经验。</p>
+    <div class="info-grid">
+        <div><b>学历：</b>全日制本科</div>
+        <div><b>毕业院校：</b>成都大学 · 计算机科学与技术</div>
+    </div>
+
+    <section>
+        <h2>核心能力</h2>
+        <ul class="skill-list">
+            <li><span class="label">前端架构：</span><span class="tag">React</span><span class="tag">Vue</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Module Federation</span><span class="tag">qiankun</span>；微前端、低代码、组件库、SDK、Monorepo。</li>
+            <li><span class="label">全栈工程：</span><span class="tag">Node.js/NestJS</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Redis/BullMQ</span><span class="tag">gRPC</span><span class="tag">Docker/K8s</span>；BFF、微服务、CI/CD。</li>
+            <li><span class="label">AI 与可视化：</span><span class="tag">LangChain/LangGraph</span><span class="tag">LlamaIndex</span><span class="tag">RAG/PGVector</span><span class="tag">高德/Cesium/Mapbox</span><span class="tag">Canvas/WebGL/WebGPU</span>。</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>工作经历</h2>
+        <article class="avoid-break">
+            <h3>喜茶企业管理有限公司 <span class="sub">高级前端 / 全栈工程师 · 2025.02 – 至今</span></h3>
+            <ul>
+                <li>主导中后台及低代码平台研发，负责画布渲染、字段统计落库、配置化页面渲染和前后端代码生成。</li>
+                <li>基于 Node.js BFF 对接宜搭系统字段，负责审批流、工作流引擎及 AI 对话能力集成。</li>
+            </ul>
+        </article>
+        <article class="avoid-break">
+            <h3>百度 - YY <span class="sub">高级前端 · 2023.05 – 2025.01</span></h3>
+            <ul>
+                <li>负责 C 端活动快配系统研发，搭建 Node.js/NestJS 微服务网关和 Redis/BullMQ 任务调度，支持设计稿到活动页面的自动化生成。</li>
+                <li>落地内部知识库问答 Agent，并维护 WebGL/WebGPU 渲染库及 Cesium/Mapbox 可视化引擎。</li>
+            </ul>
+        </article>
+        <article class="avoid-break">
+            <h3>北京字节跳动科技有限公司 <span class="sub">前端 · 2022.03 – 2023.05</span></h3>
+            <ul>
+                <li>主导 React/Vue 双技术栈低代码平台研发，落地 Module Federation 和 qiankun，支持多系统集成及历史系统升级。</li>
+                <li>负责组件库、SDK 封装发布，使用 Rspack 优化构建：项目启动速度提升 50%，构建体积缩减 30%。</li>
+            </ul>
+        </article>
+        <article class="avoid-break">
+            <h3>四川易利数字城市科技有限公司 <span class="sub">前端工程师 · 2020.06 – 2022.03</span></h3>
+            <ul>
+                <li>负责智慧城市三维可视化大屏开发，使用高德地图 API、Cesium、Mapbox 处理 GLB、GeoJSON 等空间数据。</li>
+                <li>基于 Node.js/Koa 搭建 WebSocket 网关，实现物联网数据在 GIS 地图上的实时推送与渲染。</li>
+            </ul>
+        </article>
+    </section>
+
+    <section>
+        <h2>代表项目</h2>
+        <article class="avoid-break">
+            <h3>网规大数据选址平台 <span class="project-note">高德地图 API · Canvas · React</span></h3>
+            <ul>
+                <li><span class="label">背景：</span>面向商业选址，统一展示房价、交通、商圈客流和外卖订单等空间数据。</li>
+                <li><span class="label">职责：</span>负责多业务图层体系、地图事件管理、聚合分析和 Canvas 定制化渲染组件设计。</li>
+                <li><span class="label">技术：</span>高德地图 JS API 2.0、React、Canvas；使用分级聚合、可视区域裁剪和渲染缓存处理海量数据。</li>
+                <li><span class="label">结果：</span>支持 10 万级空间数据的缩放、平移和多图层联动，并实现多边形交集及复杂业务边界绘制。</li>
+            </ul>
+        </article>
+        <article class="avoid-break">
+            <h3>全栈微服务与微前端企业级中后台 <span class="project-note">React/Vue · Spring Boot · NestJS</span></h3>
+            <ul>
+                <li><span class="label">背景：</span>企业中后台由 React、Vue 多套系统组成，需要统一工程管理和渐进式升级。</li>
+                <li><span class="label">职责：</span>负责 Monorepo、BFF、微前端集成及异步任务基础设施建设。</li>
+                <li><span class="label">技术：</span>pnpm Monorepo、NestJS、Spring Boot、gRPC、Redis、BullMQ、Module Federation。</li>
+                <li><span class="label">结果：</span>实现 React/Vue 多系统集成，支持报表生成、批量消息推送等异步任务，并降低历史系统重构成本。</li>
+            </ul>
+        </article>
+        <article class="avoid-break">
+            <h3>AI Agent 智能助手与 RAG 知识库 <span class="project-note">FastAPI · LangChain · PGVector</span></h3>
+            <ul>
+                <li><span class="label">背景：</span>面向内部业务知识和数据查询，建设可进行多轮问答及业务操作的智能助手。</li>
+                <li><span class="label">职责：</span>负责 Agent 编排、内部 API 工具接入、RAG 知识库和服务部署。</li>
+                <li><span class="label">技术：</span>FastAPI、LangChain、LangGraph、LlamaIndex、Function Call、PGVector、Docker、K8s。</li>
+                <li><span class="label">结果：</span>实现多步骤任务编排、业务 API 查询和知识库问答，支持容器化部署。</li>
+            </ul>
+        </article>
+    </section>
+
+    <section>
+        <h2>个人开源</h2>
+        <article class="avoid-break">
+            <h3>AI Agent 全栈应用框架 agent_mono <span class="project-note">个人开源 / 架构验证</span></h3>
+            <ul>
+                <li>基于 NestJS、FastAPI、gRPC/REST 构建全栈 Agent 架构，集成 LangChain、LangGraph、Tool Calling、MCP、Memory 和 RAG。</li>
+                <li>使用 React、Next.js、TailwindCSS、Zustand 构建前端；使用 PostgreSQL/PGVector、Redis、BullMQ、Docker、K8s 和 GitHub Actions 完成工程化实践。</li>
+            </ul>
+            <div class="repo">GitHub：<a class="ref-link" href="https://github.com/TaueFenCheng/agent_mono" target="_blank" rel="noopener noreferrer">github.com/TaueFenCheng/agent_mono</a></div>
+        </article>
+        <ul>
+            <li>曾向 Ant Design 及 React 生态组件库提交 PR；独立设计 Monorepo 工具链和交互式发包 CLI。</li>
+        </ul>
+    </section>
+</main>
+</body>
+</html>
