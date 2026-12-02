@@ -1,3 +1,14 @@
+---
+layout: post
+title: "数字 IC 前端设计与 ISP 方向自学指南"
+subtitle: "数字 IC 前端与 ISP 学习路线"
+date: 2026-12-02 00:00:00 +0800
+author: TangTaue
+header-img: img/home-bg.jpg
+tags:
+  - 数字IC
+---
+
 # 数字 IC 前端设计与 ISP 方向自学指南
 
 > 面向有软件开发经验、准备转向数字 IC 设计的自学者。

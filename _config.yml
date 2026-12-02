@@ -1,6 +1,6 @@
 # Site settings
-title: Your Blog
-SEOTitle: 你的博客 | Your Blog
+title: TangTaue
+SEOTitle: TangTaue 技术博客
 header-img: img/home-bg.jpg
 email: tangtaue0826@gmail.com
 email: tangtaue0826@163.com
@@ -66,7 +66,7 @@ sidebar-avatar: /img/dog.jpg      # use absolute URL, seeing it's used in both `
 
 # Featured Tags
 featured-tags: true                     # whether or not using Feature-Tags
-featured-condition-size: 1              # A tag will be featured if the size of it is more than this condition value
+featured-condition-size: 0              # Show tags even when they contain a single post
 
 
 
