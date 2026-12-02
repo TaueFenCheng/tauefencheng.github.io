@@ -25,9 +25,7 @@ header-img: "img/tag-bg.jpg"
 		<div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
             <!-- 标签云 -->
 			<div id='tag_cloud' class="tags">
-				{% for tag in site.tags %}
-				<a href="#{{ tag[0] }}" title="{{ tag[0] }}" rel="{{ tag[1].size }}">{{ tag[0] }}</a>
-				{% endfor %}
+                {% include featured-tags.html %}
 			</div>
 
             <!-- 标签列表 -->
@@ -58,6 +56,17 @@ header-img: "img/tag-bg.jpg"
 				{% endfor %}
 			</div>
 			{% endfor %}
+
+            {% for tag in site.planned-tags %}
+                {% unless site.tags[tag] %}
+                <div class="one-tag-list">
+                    <span class="fa fa-tag listing-seperator" id="{{ tag }}">
+                        <span class="tag-text">{{ tag }}</span>
+                    </span>
+                    <p>该标签的文章整理中。</p>
+                </div>
+                {% endunless %}
+            {% endfor %}
 
 		</div>
 	</div>

@@ -19,7 +19,7 @@ description: "This is TangTaue Blog"
         {{ post.content | strip_html | truncate:200 }}
     </div>
     <p class="post-meta">
-        Posted by {% if post.author %}{{ post.author }}{% else %}{{ site.title }}{% endif %} on {{ post.date | date: "%B %-d, %Y" }}
+        {% if post.author == false %}{{ post.date | date: "%B %-d, %Y" }}{% else %}Posted by {% if post.author %}{{ post.author }}{% else %}{{ site.title }}{% endif %} on {{ post.date | date: "%B %-d, %Y" }}{% endif %}
     </p>
 </div>
 <hr>

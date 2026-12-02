@@ -67,6 +67,12 @@ sidebar-avatar: /img/dog.jpg      # use absolute URL, seeing it's used in both `
 # Featured Tags
 featured-tags: true                     # whether or not using Feature-Tags
 featured-condition-size: 0              # Show tags even when they contain a single post
+planned-tags:
+  - 后端开发
+  - Java
+  - Docker
+  - 全栈
+  - NestJS
 
 
 
