@@ -5,191 +5,249 @@ permalink: /cv/
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="唐佳强，高级前端 / 全栈工程师简历">
-    <title>唐佳强 - 高级前端 / 全栈工程师</title>
-    <style>
-        * { box-sizing: border-box; }
-        :root { --ink: #202938; --muted: #667085; --line: #dfe3e8; --accent: #1769aa; }
-        body {
-            margin: 0;
-            background: #f5f7fa;
-            color: var(--ink);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
-            font-size: 14px;
-            line-height: 1.58;
-        }
-        .container {
-            max-width: 900px;
-            margin: 32px auto;
-            padding: 38px 48px;
-            background: #fff;
-            box-shadow: 0 4px 18px rgba(16, 24, 40, .06);
-        }
-        .header {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 24px;
-            padding-bottom: 18px;
-            border-bottom: 2px solid var(--ink);
-        }
-        h1 { margin: 0 0 4px; font-size: 30px; letter-spacing: 1px; }
-        .role { color: var(--accent); font-size: 15px; font-weight: 600; }
-        .contact-info { color: var(--muted); font-size: 13px; line-height: 1.8; text-align: right; }
-        .contact-info a, .ref-link { color: var(--accent); text-decoration: none; }
-        .intro { margin: 16px 0 12px; color: #344054; }
-        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; color: #475467; font-size: 13px; }
-        h2 {
-            margin: 22px 0 10px;
-            padding-bottom: 5px;
-            border-bottom: 1px solid var(--line);
-            color: var(--ink);
-            font-size: 17px;
-            line-height: 1.4;
-        }
-        h3 {
-            display: flex;
-            justify-content: space-between;
-            gap: 16px;
-            margin: 13px 0 4px;
-            font-size: 15px;
-            line-height: 1.45;
-        }
-        h3 .sub { flex: 0 0 auto; color: var(--muted); font-size: 13px; font-weight: 400; text-align: right; }
-        ul { margin: 0; padding: 0; list-style: none; }
-        li { position: relative; margin: 4px 0; padding-left: 16px; }
-        li::before { content: "•"; position: absolute; left: 0; color: var(--accent); }
-        .skill-list li { margin: 5px 0; }
-        .label { color: var(--ink); font-weight: 700; }
-        .tag { display: inline-block; margin: 0 3px 3px 0; padding: 1px 6px; border-radius: 3px; background: #f0f4f8; color: #344054; font-size: 12px; }
-        .project-note { color: var(--muted); font-size: 13px; font-weight: 400; }
-        .repo { margin-top: 3px; color: var(--muted); font-size: 13px; }
-        .repo a { overflow-wrap: anywhere; }
-        .avoid-break { break-inside: avoid; page-break-inside: avoid; }
-        @media (max-width: 680px) {
-            body { background: #fff; }
-            .container { margin: 0; padding: 24px 20px; box-shadow: none; }
-            .header, h3 { display: block; }
-            .contact-info { margin-top: 10px; text-align: left; }
-            h3 .sub { display: block; margin-top: 2px; text-align: left; }
-            .info-grid { grid-template-columns: 1fr; }
-        }
-        @media print {
-            @page { size: A4; margin: 14mm 15mm; }
-            body { background: #fff; font-size: 12px; }
-            .container { max-width: none; margin: 0; padding: 0; box-shadow: none; }
-            h2 { margin-top: 15px; }
-            h3 { margin-top: 9px; }
-            a { color: inherit; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="唐佳强，6年全栈开发经验，专注 Java、Spring Boot、NestJS 与 AI Agent 工程化">
+<title>唐佳强 - Java / NestJS 全栈工程师</title>
+<style>
+    * { box-sizing: border-box; }
+    :root {
+        --ink: #1f2937;
+        --muted: #6b7280;
+        --line: #e5e7eb;
+        --accent: #0f766e;
+        --soft: #f3f6f5;
+    }
+    body {
+        margin: 0;
+        background: #eef1f2;
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+        font-size: 13.5px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+    }
+    .page {
+        max-width: 860px;
+        margin: 28px auto;
+        padding: 40px 46px 46px;
+        background: #fff;
+        box-shadow: 0 6px 24px rgba(15, 23, 42, .08);
+    }
+    header.top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 20px;
+        padding-bottom: 14px;
+        border-bottom: 2px solid var(--ink);
+    }
+    h1 { margin: 0; font-size: 27px; letter-spacing: 2px; }
+    .role { margin-top: 3px; color: var(--accent); font-size: 14px; font-weight: 600; }
+    .contact { color: var(--muted); font-size: 12.5px; line-height: 1.85; text-align: right; white-space: nowrap; }
+    .contact a { color: inherit; text-decoration: none; }
+    .contact a:hover { color: var(--accent); }
+    h2 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 24px 0 10px;
+        font-size: 15.5px;
+        letter-spacing: .5px;
+    }
+    h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    h3 {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        margin: 14px 0 5px;
+        font-size: 14.5px;
+    }
+    h3 .org { flex: 1 1 auto; }
+    h3 .when { flex: 0 0 auto; color: var(--muted); font-size: 12.5px; font-weight: 400; }
+    p { margin: 0 0 8px; }
+    .summary { margin: 14px 0 16px; color: #374151; font-size: 14px; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    li { position: relative; margin: 4px 0; padding-left: 15px; }
+    li::before { content: ""; position: absolute; left: 3px; top: .62em; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+    .skill li { margin: 5px 0; }
+    .k { color: var(--ink); font-weight: 700; }
+    .tag {
+        display: inline-block;
+        margin: 0 4px 4px 0;
+        padding: 1px 7px;
+        border-radius: 3px;
+        background: var(--soft);
+        color: #33403c;
+        font-size: 11.5px;
+    }
+    .stack { color: var(--muted); font-size: 12.5px; font-weight: 400; }
+    .metric { font-weight: 600; }
+    .block { break-inside: avoid; page-break-inside: avoid; }
+    @media (max-width: 700px) {
+        body { background: #fff; }
+        .page { margin: 0; padding: 22px 18px 30px; box-shadow: none; }
+        header.top, h3 { display: block; }
+        .contact { margin-top: 8px; text-align: left; white-space: normal; }
+        h3 .when { display: block; margin-top: 1px; }
+    }
+    @media print {
+        @page { size: A4; margin: 13mm 14mm; }
+        body { background: #fff; font-size: 11.6px; line-height: 1.5; }
+        .page { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+        h2 { margin: 14px 0 7px; }
+        h3 { margin: 9px 0 3px; }
+        a { color: inherit; text-decoration: none; }
+    }
+</style>
 </head>
 <body>
-<main class="container">
-    <header class="header">
+<main class="page">
+    <header class="top">
         <div>
             <h1>唐佳强</h1>
-            <div class="role">高级前端 / 全栈工程师｜前端架构与 AI 应用方向</div>
+            <div class="role">6年全栈开发工程师｜Java · Spring Boot · NestJS · AI Agent</div>
         </div>
-        <div class="contact-info">
+        <div class="contact">
             <div><a href="tel:15808440294">15808440294</a> · <a href="mailto:tangtaue0826@163.com">tangtaue0826@163.com</a></div>
-            <div>深圳 · 6 年工作经验</div>
+            <div><a href="https://github.com/TaueFenCheng" target="_blank" rel="noopener noreferrer">github.com/TaueFenCheng</a></div>
+            <div>广州 / 深圳 / 成都</div>
         </div>
     </header>
 
-    <p class="intro">6 年前端及全栈研发经验，覆盖 React/Vue、微前端、Node.js BFF、GIS 可视化和 AI Agent/RAG。具备从工程基础设施、平台研发到业务交付的完整实践经验。</p>
-    <div class="info-grid">
-        <div><b>学历：</b>全日制本科</div>
-        <div><b>毕业院校：</b>成都大学 · 计算机科学与技术</div>
-    </div>
+    <p class="summary">6年全栈开发经验，重点覆盖 Java / Spring Boot 与 Node.js / NestJS 服务端开发，包括微服务、消息队列、异步任务和容器化交付；同时具备 React / Vue 前端架构、AI Agent 工程化及从需求到上线的端到端交付经验。</p>
 
     <section>
-        <h2>核心能力</h2>
-        <ul class="skill-list">
-            <li><span class="label">前端架构：</span><span class="tag">React</span><span class="tag">Vue</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Module Federation</span><span class="tag">qiankun</span>；微前端、低代码、组件库、SDK、Monorepo。</li>
-            <li><span class="label">全栈工程：</span><span class="tag">Node.js/NestJS</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Redis/BullMQ</span><span class="tag">gRPC</span><span class="tag">Docker/K8s</span>；BFF、微服务、CI/CD。</li>
-            <li><span class="label">AI 与可视化：</span><span class="tag">LangChain/LangGraph</span><span class="tag">LlamaIndex</span><span class="tag">RAG/PGVector</span><span class="tag">高德/Cesium/Mapbox</span><span class="tag">Canvas/WebGL/WebGPU</span>。</li>
+        <h2>技术技能</h2>
+        <ul class="skill">
+            <li><span class="k">后端与全栈：</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">Go · Gin</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">Docker · Kubernetes</span><span class="tag">微服务</span><span class="tag">消息队列</span></li>
+            <li><span class="k">前端与可视化：</span><span class="tag">React</span><span class="tag">Vue 2 / Vue 3</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">shadcn/ui</span><span class="tag">Zustand</span><span class="tag">H5 / 移动端</span><span class="tag">React Native</span><span class="tag">Cesium</span><span class="tag">WebGIS</span><span class="tag">WebGL / WebGPU</span><span class="tag">Rspack</span><span class="tag">Rsbuild</span></li>
+            <li><span class="k">AI Agent：</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">P.I. Agent Framework</span><span class="tag">智能体开发</span><span class="tag">Skills</span><span class="tag">Tools / MCP</span><span class="tag">Zod</span><span class="tag">RAG</span><span class="tag">SSE</span></li>
+            <li><span class="k">工程化：</span><span class="tag">Monorepo</span><span class="tag">Module Federation</span><span class="tag">CI/CD</span><span class="tag">SchemaForm</span><span class="tag">Vitest</span><span class="tag">浏览器插件</span></li>
         </ul>
     </section>
 
     <section>
         <h2>工作经历</h2>
-        <article class="avoid-break">
-            <h3>喜茶企业管理有限公司 <span class="sub">高级前端 / 全栈工程师 · 2025.02 – 至今</span></h3>
+
+        <article class="block">
+            <h3><span class="org">喜茶 <span class="stack">· 全栈开发</span></span><span class="when">2025.03 – 至今</span></h3>
             <ul>
-                <li>主导中后台及低代码平台研发，负责画布渲染、字段统计落库、配置化页面渲染和前后端代码生成。</li>
-                <li>基于 Node.js BFF 对接宜搭系统字段，负责审批流、工作流引擎及 AI 对话能力集成。</li>
+                <li>参与企业内部多个运营中后台系统的开发与维护，持续推进系统架构升级、公共能力治理和存量模块优化。</li>
+                <li>推动构建体系从 Webpack 迁移至 Rsbuild，优化开发启动、增量构建与热更新流程：dev 冷启动由约 <span class="metric">11s 降至 1s 以内</span>，完整生产构建由约 <span class="metric">40s 降至 9s 左右</span>（同机、清缓存后对比，dev 口径为全量路由编译完成）。</li>
+                <li>基于 React、TypeScript、Tailwind CSS 与 shadcn/ui 沉淀通用组件和页面规范，提升多后台系统的界面一致性与代码复用率。</li>
+                <li>面向内部原子组件库开发 MCP 服务与配套 Skills，将组件检索、用法示例及使用规范封装为 Agent 可调用能力，辅助生成符合团队规范的页面代码，减少组件查找与重复拼装成本，提升团队开发效率。</li>
+                <li>参与多个 Node.js/NestJS 微服务的维护与开发，覆盖服务接口、定时任务、消息队列及异步业务流程。</li>
+                <li>担任网规大数据 WebGIS 平台主程开发，负责地图交互、海量数据渲染、架构设计与性能优化。</li>
+                <li>独立设计并实现审批流消息通知系统（NestJS + RabbitMQ + Redis）：统一封装钉钉、邮箱、企业微信等多渠道异步发送接口，采用主消息 + 渠道子消息的两层队列与两表模型，削峰填谷并隔离各渠道发送压力与故障。</li>
+                <li>负责企业内部业务 H5 页面与 React Native 应用开发，涵盖移动端适配、Hybrid 交互与原生能力对接，沉淀可复用的多端页面与组件能力。</li>
+                <li>参与宜搭低代码系统的全栈建设，落地微服务、异步任务及 AI 智能问答和页面生成能力。</li>
+                <li>设计 Agent 工具调用链路：基于 Zod 校验工具参数，由 Agent Runtime 生成唯一调用 ID，并通过映射表将调用 ID 与 SSE 状态事件绑定，实现工具调用状态可追踪与增量更新。</li>
+                <li>定义统一 Agent 流式事件（用户输入、工具调用、工具执行状态、工具结果、文本增量、本轮结束），打通 NestJS SSE 与前端增量渲染链路。</li>
+                <li>落地超时与失败治理：MCP 调用超时或异常时返回结构化工具错误并输出明确日志，避免阻塞主流程；对副作用类操作引入业务幂等键，将超时标记为结果未知并先查询后重试，防止重复执行。</li>
             </ul>
         </article>
-        <article class="avoid-break">
-            <h3>百度 - YY <span class="sub">高级前端 · 2023.05 – 2025.01</span></h3>
+
+        <article class="block">
+            <h3><span class="org">YY <span class="stack">· 高级前端开发</span></span><span class="when">2023.06 – 2024.12</span></h3>
             <ul>
-                <li>负责 C 端活动快配系统研发，搭建 Node.js/NestJS 微服务网关和 Redis/BullMQ 任务调度，支持设计稿到活动页面的自动化生成。</li>
-                <li>落地内部知识库问答 Agent，并维护 WebGL/WebGPU 渲染库及 Cesium/Mapbox 可视化引擎。</li>
+                <li>研发 PC/H5 活动与宣发页面并迭代基础组件库，支撑亿级流量活动稳定交付。</li>
+                <li>维护 WebGL、WebGPU、Canvas 渲染引擎，交付高性能动效与交互能力。</li>
+                <li>研发 Figma to Code 与 C 端快配系统，通过模板化配置将单页面开发周期从 2 天缩短至 2 小时。</li>
+                <li>具备浏览器插件开发经验，参与浏览器能力与业务页面的集成和交互功能研发。</li>
+                <li>推动 Cursor、Claude Code 辅助编码落地，将重复 UI 开发耗时降低 50%。</li>
             </ul>
         </article>
-        <article class="avoid-break">
-            <h3>北京字节跳动科技有限公司 <span class="sub">前端 · 2022.03 – 2023.05</span></h3>
+
+        <article class="block">
+            <h3><span class="org">北京字节跳动科技有限公司 <span class="stack">· 前端开发</span></span><span class="when">2022.03 – 2023.05</span></h3>
             <ul>
-                <li>主导 React/Vue 双技术栈低代码平台研发，落地 Module Federation 和 qiankun，支持多系统集成及历史系统升级。</li>
-                <li>负责组件库、SDK 封装发布，使用 Rspack 优化构建：项目启动速度提升 50%，构建体积缩减 30%。</li>
+                <li>迭代 B 端与 C 端商业化广告系统，支撑日均亿级曝光的广告投放与业务管理。</li>
+                <li>开发 B 端低代码配置平台，落地主题换肤、组件拖拽与页面生成能力，减少 70% 重复页面开发。</li>
+                <li>封装 Monorepo 跨端基础能力，统一 Hybrid Bridge 与请求层，适配多端业务页面。</li>
+                <li>基于 Rspack · Rsbuild 建设多模板脚手架，将项目搭建效率提升 50% 以上。</li>
             </ul>
         </article>
-        <article class="avoid-break">
-            <h3>四川易利数字城市科技有限公司 <span class="sub">前端工程师 · 2020.06 – 2022.03</span></h3>
+
+        <article class="block">
+            <h3><span class="org">四川易利数字城市科技有限公司 <span class="stack">· WebGIS 开发</span></span><span class="when">2020.06 – 2022.02</span></h3>
             <ul>
-                <li>负责智慧城市三维可视化大屏开发，使用高德地图 API、Cesium、Mapbox 处理 GLB、GeoJSON 等空间数据。</li>
-                <li>基于 Node.js/Koa 搭建 WebSocket 网关，实现物联网数据在 GIS 地图上的实时推送与渲染。</li>
+                <li>基于 Cesium、Three.js 开发多个智慧城市三维可视化大屏，支持城市级 BIM/CIM 及 glb、GeoJSON、3D Tiles 空间数据展示。</li>
+                <li>搭建 WebSocket 实时消息服务，实现大屏秒级数据更新，支撑交通调度、应急管理及多屏联动场景。</li>
             </ul>
         </article>
     </section>
 
     <section>
-        <h2>代表项目</h2>
-        <article class="avoid-break">
-            <h3>网规大数据选址平台 <span class="project-note">高德地图 API · Canvas · React</span></h3>
+        <h2>项目经历</h2>
+
+        <article class="block">
+            <h3>1. 宜搭低代码系统 <span class="stack">React · Node.js · NestJS · LangChain · LangGraph · P.I. · Skills · Tools · SSE · 微服务</span></h3>
             <ul>
-                <li><span class="label">背景：</span>面向商业选址，统一展示房价、交通、商圈客流和外卖订单等空间数据。</li>
-                <li><span class="label">职责：</span>负责多业务图层体系、地图事件管理、聚合分析和 Canvas 定制化渲染组件设计。</li>
-                <li><span class="label">技术：</span>高德地图 JS API 2.0、React、Canvas；使用分级聚合、可视区域裁剪和渲染缓存处理海量数据。</li>
-                <li><span class="label">结果：</span>支持 10 万级空间数据的缩放、平移和多图层联动，并实现多边形交集及复杂业务边界绘制。</li>
+                <li>基于 Node.js、NestJS 与微服务架构开发低代码服务端模块，通过定时任务和消息队列处理数据同步、业务补偿及异步流程。</li>
+                <li>集成基于 LangChain 与 LangGraph 的 AI Agent，为低代码平台提供智能问答和自然语言生成页面能力，统一适配 6 类模型 Provider。</li>
+                <li>对接 P.I. Agent Framework 开发业务智能体，结合业务上下文、Skills 与 Tools 编排智能问答和页面生成流程。</li>
+                <li>建设业务 Skills 与 Tools 扩展体系，通过 SKILL.md 动态加载业务知识，统一注册内置、本地及 MCP 3 类 Tools，使 Agent 能按场景调用业务能力完成任务。</li>
+                <li>设计模型选择、工具调用、推理过程、文本增量和运行结果等 Agent 事件，形成统一的任务状态协议。</li>
+                <li>抽象统一模型调用与流式事件协议，通过 Provider Adapter 抹平 6 类模型在流式增量、工具调用格式上的差异，并维护模型能力矩阵，在不支持流式或工具调用的模型上做降级与明确报错。</li>
+                <li>工具参数在流式过程中累积完整后再解析并做 Zod 校验，校验失败时不执行工具并回传结构化错误，避免前端误判工具执行成功。</li>
+                <li>打通 NestJS SSE、Next.js ReadableStream 与 React 增量渲染链路，流式展示回答、推理过程和工具执行状态。</li>
             </ul>
         </article>
-        <article class="avoid-break">
-            <h3>全栈微服务与微前端企业级中后台 <span class="project-note">React/Vue · Spring Boot · NestJS</span></h3>
+
+        <article class="block">
+            <h3>2. 审批流消息通知系统 <span class="stack">NestJS · RabbitMQ · Redis · TypeScript · 定时任务 · 钉钉 / 邮箱 / 企业微信</span></h3>
             <ul>
-                <li><span class="label">背景：</span>企业中后台由 React、Vue 多套系统组成，需要统一工程管理和渐进式升级。</li>
-                <li><span class="label">职责：</span>负责 Monorepo、BFF、微前端集成及异步任务基础设施建设。</li>
-                <li><span class="label">技术：</span>pnpm Monorepo、NestJS、Spring Boot、gRPC、Redis、BullMQ、Module Federation。</li>
-                <li><span class="label">结果：</span>实现 React/Vue 多系统集成，支持报表生成、批量消息推送等异步任务，并降低历史系统重构成本。</li>
+                <li><span class="k">背景：</span>审批流服务需要将审批待办、结果与超时提醒及时推送给相关人，渠道多样、峰值集中，且下游渠道存在限流与偶发不稳定，下游失败不能影响审批主流程。</li>
+                <li><span class="k">职责：</span>负责通知系统的架构设计、消息模型、渠道接入与失败补偿机制，并对外提供多组异步发送通知接口。</li>
+                <li><span class="k">技术：</span>NestJS、RabbitMQ、Redis、TypeScript、消息队列表驱动定时任务；统一渠道适配层封装钉钉、邮箱、企业微信等通知渠道（含内部钉钉应用通知）。</li>
+                <li><span class="k">两层队列 + 两表模型：</span>主消息队列承接审批事件并落主消息表，保存业务上下文与整体发送状态；再按渠道拆分出子消息进入各渠道队列并落子消息表，逐渠道记录发送状态、重试次数与错误信息，使各渠道可以独立消费、独立限速与独立重试。</li>
+                <li><span class="k">削峰填谷：</span>利用 MQ 缓冲审批高峰期的通知流量，按渠道控制消费并发与发送速率，避免下游渠道限流导致大量通知失败或堆积。</li>
+                <li><span class="k">幂等设计：</span>基于 Redis 存储业务唯一键并配合 CAS 原子操作抢占发送权、驱动主消息与子消息的状态流转，避免 MQ 重投、重试与并发消费导致的重复通知。</li>
+                <li><span class="k">定时任务与补偿：</span>定时扫描未完成、失败与超时未回写的主消息及子消息，进行重试与状态对账，兜底队列丢失或消费异常，并与幂等状态保持一致。</li>
+                <li><span class="k">结果：</span>通知发送与审批业务解耦，审批主流程不再受渠道抖动影响；新增通知渠道只需扩展一个适配器与对应子消息消费逻辑。</li>
             </ul>
         </article>
-        <article class="avoid-break">
-            <h3>AI Agent 智能助手与 RAG 知识库 <span class="project-note">FastAPI · LangChain · PGVector</span></h3>
+
+        <article class="block">
+            <h3>3. 网规大数据 WebGIS 平台（主程开发） <span class="stack">React · TypeScript · Zustand · IndexedDB · Web Worker · GIS</span></h3>
             <ul>
-                <li><span class="label">背景：</span>面向内部业务知识和数据查询，建设可进行多轮问答及业务操作的智能助手。</li>
-                <li><span class="label">职责：</span>负责 Agent 编排、内部 API 工具接入、RAG 知识库和服务部署。</li>
-                <li><span class="label">技术：</span>FastAPI、LangChain、LangGraph、LlamaIndex、Function Call、PGVector、Docker、K8s。</li>
-                <li><span class="label">结果：</span>实现多步骤任务编排、业务 API 查询和知识库问答，支持容器化部署。</li>
+                <li>担任项目主程，负责地图模块架构设计与核心功能研发，支持多图层管理、地图事件交互、海量点位及 Marker 渲染。</li>
+                <li>使用 Zustand 按地图、图层、点位等业务领域拆分 Store，降低全局状态耦合并提升状态维护效率。</li>
+                <li>基于发布订阅模式解耦地图实例与业务组件，实现图层、点位、筛选条件及交互事件之间的灵活通信与联动。</li>
+                <li>结合 IndexedDB 缓存大规模地图数据，并使用 Web Worker 承担数据计算与转换任务，降低主线程压力和页面内存占用。</li>
+                <li>优化热力图的数据聚合、计算与渲染流程，改善大数据量场景下的地图响应速度和交互流畅度。</li>
             </ul>
         </article>
+
+        <article class="block">
+            <h3>4. 统一中后台体系：商家端与内部系统 <span class="stack">React / Vue · Rspack · Module Federation · Monorepo · 微前端</span></h3>
+            <ul>
+                <li>服务于商家端、内部系统及对外平台，覆盖 B 端业务管理与部分 C 端运维，通过线索/流量数据驱动商业化。</li>
+                <li>SchemaForm 配置体系：采用 Schema 驱动 Search/Table/Modal 表单，封装 20+ 基础组件，Vitest 单元测试覆盖率 &gt;90%，提效 60%+。</li>
+                <li>Monorepo 大仓：封装 utils、request、components、schema-config 等公共层，基于 unpkg 实现版本控制与 CI/CD 自动化发布。</li>
+                <li>微前端运行时：基于 Module Federation 封装远程模块动态加载能力，支持多版本共存、版本兼容检查、智能缓存、预加载、卸载及多 CDN 故障转移。</li>
+                <li>跨框架适配：建设 React 与 Vue 适配层，实现 React 远程组件在不同技术栈宿主中的复用，并通过事件总线解耦跨模块通信，推动存量项目渐进升级。</li>
+                <li>类型与质量体系：实现远程模块 TypeScript 类型自动同步，发布核心运行时、React Adapter、Vue Adapter 3 个独立包，并通过 155+ 单元测试覆盖加载、回退、预加载和版本检查等场景。</li>
+                <li>构建性能优化：主导 Webpack 到 Rspack 迁移，启动速度提升 50%，构建体积缩小 30%，HMR 小于 200ms。</li>
+                <li>MF Share Lib 依赖治理：减少重复打包，懒加载首屏体积减少 40%，Router 预加载提升页面跳转体验。</li>
+                <li>中后台文档站点：组件 Props 自动录入，覆盖 100% 公共组件，降低协作成本。</li>
+            </ul>
+        </article>
+
     </section>
 
     <section>
-        <h2>个人开源</h2>
-        <article class="avoid-break">
-            <h3>AI Agent 全栈应用框架 agent_mono <span class="project-note">个人开源 / 架构验证</span></h3>
-            <ul>
-                <li>基于 NestJS、FastAPI、gRPC/REST 构建全栈 Agent 架构，集成 LangChain、LangGraph、Tool Calling、MCP、Memory 和 RAG。</li>
-                <li>使用 React、Next.js、TailwindCSS、Zustand 构建前端；使用 PostgreSQL/PGVector、Redis、BullMQ、Docker、K8s 和 GitHub Actions 完成工程化实践。</li>
-            </ul>
-            <div class="repo">GitHub：<a class="ref-link" href="https://github.com/TaueFenCheng/agent_mono" target="_blank" rel="noopener noreferrer">github.com/TaueFenCheng/agent_mono</a></div>
-        </article>
+        <h2>教育经历</h2>
         <ul>
-            <li>曾向 Ant Design 及 React 生态组件库提交 PR；独立设计 Monorepo 工具链和交互式发包 CLI。</li>
+            <li>成都大学 · 计算机科学与技术 · 全日制本科（2016 – 2020）</li>
+            <li>英语：CET-6（大学英语六级）</li>
         </ul>
+    </section>
+    <section>
+        <h2>职业概述</h2>
+        <p>6年全栈开发经验，主要使用 Java / Spring Boot 与 Node.js / NestJS 构建微服务、异步任务和业务平台，熟悉消息队列、Redis、Docker 与 Kubernetes。具备 React / Vue、低代码平台和 WebGIS 项目经验，并参与 LangGraph、P.I. Agent Framework、业务 Skills / Tools、MCP 与 SSE 流式交互实践，能够承担前后端协同及端到端交付。</p>
     </section>
 </main>
 </body>
